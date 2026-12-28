@@ -1,6 +1,5 @@
 import { getTranslations } from 'next-intl/server';
 import Navigation from '@/components/Navigation';
-import Banner from '@/components/Banner';
 import Footer from '@/components/Footer';
 import { getSortedSermons } from '@/lib/sermons';
 import SermonsListClient from './SermonsListClient';
@@ -45,7 +44,6 @@ export default async function SermonsPage({ params: { locale } }: PageProps) {
   return (
     <main>
       <Navigation locale={locale} />
-      <Banner locale={locale} />
 
       {/* Hero Section */}
       <section className="relative bg-gradient-to-r from-primary-600 via-secondary-600 to-accent-600 text-white py-20">
